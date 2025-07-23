@@ -1,0 +1,7 @@
+{
+  "gcp_project_id": "og-foo-bar-123",
+  "firestore_collection": "test_collection",
+  "document_id_field": "id",
+  "store_as_json_blob": true,
+  "compress_json_blob": true
+}
