@@ -21,7 +21,7 @@ requires-python = ">=3.9"
 dependencies = [
     "singer-sdk~=0.46.4",
     "requests~=2.32.3",
-    "google-cloud-firestore~=2.21.0",
+    "google-cloud-firestore~=2.23.0",
     "zstandard (>=0.23.0,<0.24.0)",
 ]
 
